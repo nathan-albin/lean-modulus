@@ -4,6 +4,7 @@ import LeanModulus.Common.Energy
 import LeanModulus.Common.ExtremePoints
 import LeanModulus.Common.FamilyOfObjects
 import LeanModulus.Common.GraphicMatroid
+import LeanModulus.Common.GraphicMatroid_new
 import LeanModulus.Common.Multigraph
 import LeanModulus.Common.Pairing
 import LeanModulus.Common.SimpleGraph
