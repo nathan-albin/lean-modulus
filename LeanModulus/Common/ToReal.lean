@@ -102,7 +102,7 @@ theorem convex_toReal_image_adm : Convex ℝ (Density.toReal '' Γ.Adm) := by
   intro d₁ hd₁
   rw [StarConvex]
   intro d₂ hd₂ θ₁ θ₂ hθ₁ hθ₂ hsum
-  rw [Set.image, Set.mem_setOf]
+  rw [Set.image, Set.mem_ofPred]
   obtain ⟨ρ₁, hρ₁, rfl⟩ := hd₁
   obtain ⟨ρ₂, hρ₂, rfl⟩ := hd₂
   set ρ := θ₁.toNNReal • ρ₁ + θ₂.toNNReal • ρ₂ with hρ

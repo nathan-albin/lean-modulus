@@ -56,7 +56,7 @@ theorem isCompact_setOf_isMinOn
     exact h ▸ hK.inter_right (isClosed_singleton.preimage l.continuous)
   ext x
   constructor
-  · simp only [Set.mem_setOf_eq, Set.mem_inter_iff, Set.mem_preimage, Set.mem_singleton_iff,
+  · simp only [Set.mem_ofPred_eq, Set.mem_inter_iff, Set.mem_preimage, Set.mem_singleton_iff,
       isMinOn_iff]
     rintro ⟨hx, hmin⟩
     have hxle : l x ≤ l xStar := hmin xStar hxStars

@@ -99,7 +99,7 @@ theorem convex_adm (Γ : FamilyOfObjects E) : Convex ℝ≥0 Γ.Adm := by
   intro ρ₁ hρ₁
   rw [StarConvex]
   intro ρ₂ hρ₂ θ₁ θ₂ hθ₁ hθ₂ hsum
-  rw [Adm, Set.mem_setOf, Density.IsAdmissible]
+  rw [Adm, Set.mem_ofPred, Density.IsAdmissible]
   intro γ hγ
   rw [Density.length_add, Density.length_smul, Density.length_smul]
   have h₁ := hρ₁ γ hγ
